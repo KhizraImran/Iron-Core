@@ -10,35 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <style>
-    /* ── Page-specific styles ── */
-    .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-    .featured-trainer-card {
-      display: flex; gap: 18px; align-items: center;
-      background: var(--dark2);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 4px;
-      padding: 20px;
-      transition: transform var(--transition), border-color var(--transition);
-    }
-    .featured-trainer-card:hover { transform: translateY(-5px); border-color: rgba(255,85,0,0.3); }
-    .featured-trainer-card img {
-      width: 70px; height: 70px; min-width: 70px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid var(--orange);
-    }
-    .featured-trainer-card .tc-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.05rem; text-transform: uppercase; }
-    .featured-trainer-card .tc-spec { font-size: 0.8rem; color: var(--orange); font-weight: 600; margin-top: 3px; }
-    .featured-trainer-card .tc-exp  { font-size: 0.75rem; color: var(--gray); margin-top: 4px; }
-
-    @media (max-width: 1024px) {
-      .why-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 480px) {
-      .why-grid { grid-template-columns: 1fr; }
-    }
-  </style>
 </head>
 <body>
 
@@ -88,7 +59,7 @@
        HERO SECTION
        ============================================================ -->
   <section class="hero">
-    <div class="hero-bg" style="background-image: url('https://images.pexels.com/photos/20594792/pexels-photo-20594792.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1600');"></div>
+    <div class="hero-bg" data-bg="https://images.pexels.com/photos/20594792/pexels-photo-20594792.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1600"></div>
 
     <div class="hero-content">
       <div class="hero-tag">
@@ -140,7 +111,7 @@
   <!-- ============================================================
        WHY CHOOSE US
        ============================================================ -->
-  <section class="section" style="background: var(--dark2);">
+  <section class="section section-dark2">
     <div class="section-header center reveal">
       <div class="section-tag">Why IronCore</div>
       <h2 class="section-title">More Than a <span>Gym</span></h2>
@@ -171,7 +142,7 @@
     </div>
 
     <!-- Animated Stats Row -->
-    <div class="grid-4" style="margin-top: 50px;">
+    <div class="grid-4 mt-50">
       <div class="stat-card reveal stagger-1">
         <div class="stat-number"><span class="counter" data-target="5200" data-suffix="+">0</span></div>
         <div class="stat-label">Members Trained</div>
@@ -194,7 +165,7 @@
   <!-- ============================================================
        FEATURED PROGRAMS
        ============================================================ -->
-  <section class="section" style="background: var(--black);">
+  <section class="section section-black">
     <div class="featured-header reveal">
       <div>
         <div class="section-tag">Our Programs</div>
@@ -213,7 +184,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-purple">Advanced</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 60 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 60 min</span>
           </div>
           <h3>CrossFit Ignite</h3>
           <p>Push past your limits with high-intensity functional movements. Build explosive power, endurance, and mental grit.</p>
@@ -233,7 +204,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-orange">Intermediate</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 75 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 75 min</span>
           </div>
           <h3>Power Builder</h3>
           <p>Structured hypertrophy and strength training. Progressive overload system designed by champion powerlifters.</p>
@@ -253,7 +224,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-gray">Beginner</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 45 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 45 min</span>
           </div>
           <h3>Cardio Torch</h3>
           <p>Maximum calorie burn in minimum time. Interval training sequences that keep your metabolism fired up all day.</p>
@@ -269,7 +240,7 @@
   <!-- ============================================================
        FEATURED TRAINERS
        ============================================================ -->
-  <section class="section" style="background: var(--dark2);">
+  <section class="section section-dark2">
     <div class="featured-header reveal">
       <div>
         <div class="section-tag">Our Coaches</div>
@@ -318,7 +289,7 @@
        CTA BANNER — PRICING
        ============================================================ -->
   <div class="cta-banner reveal">
-    <h2>Ready to <span style="color:var(--orange);">Forge</span> Your Best Self?</h2>
+    <h2>Ready to <span class="text-orange">Forge</span> Your Best Self?</h2>
     <p>Join thousands of athletes already crushing their goals at IronCore. Choose your plan and start today.</p>
     <div class="btn-group">
       <a href="pricing.html" class="btn btn-primary"><i class="fas fa-crown"></i> View Membership Plans</a>

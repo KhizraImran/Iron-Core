@@ -4,6 +4,11 @@
 
 document.addEventListener('DOMContentLoaded', function () {
 
+  /* ── 0. DATA-BG → BACKGROUND IMAGE (keeps markup free of style="") ─ */
+  document.querySelectorAll('[data-bg]').forEach(function (el) {
+    el.style.backgroundImage = 'url(' + el.dataset.bg + ')';
+  });
+
   /* ── 1. NAVBAR: Scroll Effect ─────────────────────────────── */
   const navbar = document.getElementById('navbar');
   function onScroll() {

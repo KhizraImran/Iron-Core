@@ -7,15 +7,6 @@
   <meta name="description" content="Explore all IronCore Fitness workout programs — Strength, Cardio, Yoga, CrossFit, Boxing and more." />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <style>
-    .programs-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
-    }
-    @media (max-width: 1024px) { .programs-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 480px)  { .programs-grid { grid-template-columns: 1fr; } }
-  </style>
 </head>
 <body>
 
@@ -66,14 +57,14 @@
       <h1>Our <span>Programs</span></h1>
       <div class="breadcrumb">
         <a href="index.html">Home</a>
-        <span class="sep"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i></span>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
         <span>Programs</span>
       </div>
     </div>
   </div>
 
   <!-- PROGRAMS SECTION -->
-  <section class="section" style="background: var(--black);">
+  <section class="section section-black">
     <div class="section-header reveal">
       <div class="section-tag">All Programs</div>
       <h2 class="section-title">Choose Your <span>Battle</span></h2>
@@ -102,7 +93,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-purple">Advanced</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 60 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 60 min</span>
           </div>
           <h3>CrossFit Ignite</h3>
           <p>Push past your limits with high-intensity functional movements. Build explosive power, endurance, and mental grit.</p>
@@ -122,7 +113,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-orange">Intermediate</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 75 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 75 min</span>
           </div>
           <h3>Power Builder</h3>
           <p>Structured hypertrophy and strength training. Progressive overload designed by champion powerlifters.</p>
@@ -142,7 +133,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-gray">Beginner</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 45 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 45 min</span>
           </div>
           <h3>Cardio Torch</h3>
           <p>Maximum calorie burn in minimum time. HIIT sequences that keep your metabolism fired up all day long.</p>
@@ -162,7 +153,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-orange">Intermediate</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 90 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 90 min</span>
           </div>
           <h3>Iron Barbell Club</h3>
           <p>Master the big three — squat, bench, deadlift. Technique-first coaching for raw strength gains.</p>
@@ -173,16 +164,16 @@
         </div>
       </div>
 
-      <!-- Shadow Boxing -->
+      <!-- Combat Boxing -->
       <div class="card program-card reveal stagger-2" data-category="boxing">
         <div class="card-img">
           <img src="https://images.pexels.com/photos/3838705/pexels-photo-3838705.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=600" alt="Shadow Boxing" />
-          <span class="badge badge-orange cat-badge" style="background:#e11d48;">Boxing</span>
+          <span class="badge badge-pink cat-badge">Boxing</span>
         </div>
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-gray">All Levels</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 55 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 55 min</span>
           </div>
           <h3>Combat Boxing</h3>
           <p>Learn real boxing technique while torching fat. Bag work, combos, footwork, and fight conditioning.</p>
@@ -193,7 +184,7 @@
         </div>
       </div>
 
-      <!-- Yoga Flow -->
+      <!-- Power Yoga Flow -->
       <div class="card program-card reveal stagger-3" data-category="yoga">
         <div class="card-img">
           <img src="https://images.pexels.com/photos/6392833/pexels-photo-6392833.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=600" alt="Yoga Flow" />
@@ -202,7 +193,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-gray">Beginner</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 60 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 60 min</span>
           </div>
           <h3>Power Yoga Flow</h3>
           <p>Strength, flexibility, and mindfulness in one class. Build an athlete's body while achieving inner balance.</p>
@@ -222,7 +213,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-purple">Advanced</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 45 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 45 min</span>
           </div>
           <h3>Metcon Madness</h3>
           <p>Pure metabolic conditioning. Every session is a race against the clock — forge elite work capacity.</p>
@@ -242,7 +233,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-orange">Intermediate</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 40 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 40 min</span>
           </div>
           <h3>Sprint & Burn</h3>
           <p>Treadmill-based sprint intervals paired with kettlebell circuits. Maximum fat loss in minimal time.</p>
@@ -262,7 +253,7 @@
         <div class="card-body">
           <div class="card-meta">
             <span class="badge badge-gray">Beginner</span>
-            <span style="font-size:0.78rem;color:var(--gray);"><i class="fas fa-clock"></i> 75 min</span>
+            <span class="meta-sm"><i class="fas fa-clock"></i> 75 min</span>
           </div>
           <h3>Yin Yoga Restore</h3>
           <p>Deep passive stretching and recovery. Restores mobility, reduces injury risk, and rebuilds the mind-body connection.</p>
@@ -278,7 +269,7 @@
 
   <!-- CTA -->
   <div class="cta-banner reveal">
-    <h2>Ready to <span style="color:var(--orange);">Start</span> Your Journey?</h2>
+    <h2>Ready to <span class="text-orange">Start</span> Your Journey?</h2>
     <p>Join a program today and experience the IronCore difference.</p>
     <div class="btn-group">
       <a href="pricing.html" class="btn btn-primary"><i class="fas fa-crown"></i> View Membership Plans</a>
